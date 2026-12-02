@@ -8,7 +8,7 @@
 
 ## Projects
 
-### Conformal Prediction for Exoplanet Classification (2026)
+### Conformal Prediction for Exoplanet Classification (In progress - 2026)
 
 #### Repo: https://github.com/HeavyMoonshine/ECE_4424_Fall_2026_Project
 
