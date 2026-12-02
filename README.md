@@ -8,6 +8,29 @@
 
 ## Projects
 
+### Conformal Prediction for Exoplanet Classification (2026)
+
+#### Repo: https://github.com/HeavyMoonshine/ECE_4424_Fall_2026_Project
+
+#### Collaborated with: [Pranav Harish](https://github.com/pharish2024S), [Ermuun Boldbaatar](https://github.com/HeavyMoonshine), [Viraj Chawda](https://github.com/flairbop)
+
+Group capstone project for CS4824 Machine Learning at Virginia Tech (note that my contributions are from my school account, [connors75](https://github.com/connors75)). NASA scientists often run into problems when trying to classify legitimate exoplanet activity in light curves from other unrelated solar activity. We explored whether or not we could use a conformal prediction machine learning model to correctly classify these light curves, while also minimizing the need for human hand-off. We compared results against a baseline convolutional neural network, and ran experiments with factors like gaussian noise and more realistic solar flares to determine a point where conformal prediction would practically outperform a standard CNN.
+
+#### Tools/Skills
+
+- Python
+- PyTorch
+- Neural Networks
+- Conformal Prediction
+- [Lightkurve API](https://lightkurve.github.io/lightkurve/)
+- [NASA Kepler Dataset](https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html)
+- NumPy
+- Pandas
+
+<br>
+
+---
+
 
 ### Pytorch Sports Image Classifier (2026)
 
