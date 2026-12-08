@@ -8,13 +8,13 @@
 
 ## Projects
 
-### Conformal Prediction for Exoplanet Classification (In progress - 2026)
+### Conformal Prediction for Reliable Exoplanet Classification (2026)
 
 #### Repo: https://github.com/HeavyMoonshine/ECE_4424_Fall_2026_Project
 
 #### Collaborated with: [Pranav Harish](https://github.com/pharish2024S), [Ermuun Boldbaatar](https://github.com/HeavyMoonshine), [Viraj Chawda](https://github.com/flairbop)
 
-Group capstone project for CS4824 Machine Learning at Virginia Tech (note that my contributions are from my school account, [connors75](https://github.com/connors75)). NASA scientists often run into problems when trying to classify legitimate exoplanet activity in light curves from other unrelated solar activity. We explored whether or not we could use a conformal prediction machine learning model to correctly classify these light curves, while also minimizing the need for human hand-off. We compared results against a baseline convolutional neural network, and ran experiments with factors like gaussian noise and more realistic solar flares to determine a point where conformal prediction would practically outperform a standard CNN.
+Group capstone project for CS4824 Machine Learning at Virginia Tech (note that my contributions are from my school account, [connors75](https://github.com/connors75)). NASA scientists often run into problems when trying to classify legitimate exoplanet activity in light curves from other unrelated solar activity. We explored whether or not we could use a conformal prediction machine learning model to correctly classify these light curves, while also minimizing the need for human hand-off. We compared results against a baseline convolutional neural network, and ran experiments with factors like gaussian noise and more realistic stellar flares to determine a point where conformal prediction would practically outperform a standard CNN.
 
 #### Tools/Skills
 
@@ -26,6 +26,30 @@ Group capstone project for CS4824 Machine Learning at Virginia Tech (note that m
 - [NASA Kepler Dataset](https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html)
 - NumPy
 - Pandas
+
+#### Contributions
+
+- Built and trained the baseline convolutional neural network. The model goes through 3 layers with 16, 32, and 64 respective output channels, with ReLU activation and max pooling after the first 2 layers. A learning rate of 0.001 was used, with a batch size of 32 over 250 training epochs.
+- Built and ran initial stellar flare experiments. Injected stellar flares into our testing data, and compared the results on that training set between our CCN baseline and conformal prediction models.
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./images/exoplanet/exoplanet_loss_curves.png" alt="baseline model loss curves" width="100%">
+    </td>
+    <td width="50%">
+      <img src="./images/exoplanet/exoplanet_baseline_vs_conformal_flare.png" alt="stellar flare initial experiment results" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center; border: 0px">
+        <p >Baseline CNN loss curves</p>
+    </td>
+    <td style="text-align: center; border: 0px">
+        <p>Initial stellar flare experiment results</p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -46,6 +70,11 @@ Pytorch project that uses a pre-trained dataset containing images of 100 sports 
 - Model Evaluation
 - NumPy
 
+#### Demo Image
+
+![Demo image showing model correctly predicting a baseball game](./images/sports_ml/sports_ml_demo-image.png)
+<p style="text-align: center">Model correctly classifying a picture I took at a baseball game</p>
+
 <br>
 
 ---
@@ -54,14 +83,36 @@ Pytorch project that uses a pre-trained dataset containing images of 100 sports 
 
 #### Repo: https://github.com/connorstratton/march_madness_database
 
-Python project that allows the users to view information about march madness results. Can view specific team results, past champions, or compare team performances on graphs created with pandas.
+Python command line project that allows the user to view information about march madness results. Can view specific team results, past champions, or compare team performances on graphs created with pandas.
+
+**Note**: Only supports data from 2008-2025
 
 #### Tools/Skills
 
 - Python
-- SQL
-- Sqlite
+- SQL (Sqlite)
 - Pandas
+
+#### Demo Images
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./images/mm_db/mm_db_team.png" alt="individual team results showing for Virginia Tech" width="100%">
+    </td>
+    <td width="50%">
+      <img src="./images/mm_db/mm_db_graph.png" alt="graph comparing team performances" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center; border: 0px">
+        <p >Single team tournament history</p>
+    </td>
+    <td style="text-align: center; border: 0px">
+        <p>Output graph comparing team histories</p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -70,7 +121,6 @@ Python project that allows the users to view information about march madness res
 ### Machine Learning Rock-Paper-Scissors (2024)
 
 #### Repo: https://github.com/connorstratton/AI_RPS
-#### Demo: https://connorstratton.github.io/AI_RPS/
 
 Project created for a camp I ran at [theCoderSchool](https://www.thecoderschool.com/). Trained a machine learning model through [Teachable Machine](https://teachablemachine.withgoogle.com/) to recognize rock, paper, and scissors hand signs through your webcam to play against the randomly-selecting computer.
 
@@ -81,6 +131,8 @@ Project created for a camp I ran at [theCoderSchool](https://www.thecoderschool.
 - Python
 - Flask
 - HTML/CSS
+
+#### Demo Link: https://connorstratton.github.io/AI_RPS/
 
 <br>
 
@@ -96,7 +148,7 @@ Some small pre-college projects I had fun with wanted to toss into a separate re
 
 - Python turtle DVD logo
     - Used turtle graphics to recreate the classic DVD logo bouncing around the screen; tracks corner collisions
-- Python turtle Hokie
+- Python turtle Hokiebird
     - Drew Virginia Tech's Hokiebird logo in turtle graphics; mapped out coordinates for an accurate image.
 - Local Golfing HTML site
     - High school HTML/CSS project creating a website desrcibing some local golf courses
