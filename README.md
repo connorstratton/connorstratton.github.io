@@ -32,14 +32,14 @@ Group capstone project for CS4824 Machine Learning at Virginia Tech (note that m
 - Built and trained the baseline convolutional neural network. The model goes through 3 layers with 16, 32, and 64 respective output channels, with ReLU activation and max pooling after the first 2 layers. A learning rate of 0.001 was used, with a batch size of 32 over 250 training epochs.
 - Built and ran initial stellar flare experiments. Injected stellar flares into our testing data, and compared the results on that training set between our CCN baseline and conformal prediction models.
 
-<table style="border: 0; border-collapse: collapse;">
+<table>
   <tr>
-    <td width="50%" align="center" style="border: 0;">
+    <td width="50%" align="center">
         <img src="./images/exoplanet/exoplanet_loss_curves.png" alt="baseline model loss curves" width="100%">
         <br>
         <p>Baseline CNN loss curves</p>
     </td>
-    <td width="50%" align="center" style="border: 0;">
+    <td width="50%" align="center">
       <img src="./images/exoplanet/exoplanet_baseline_vs_conformal_flare.png" alt="stellar flare initial experiment results" width="100%">
         <br>
         <p>Initial stellar flare experiment results</p>
@@ -68,12 +68,15 @@ Pytorch project that uses a pre-trained dataset containing images of 100 sports 
 
 #### Demo Image
 
-<div align="center">
-    <img src="./images/sports_ml/sports_ml_demo-image.png"
-        alt="Model correctly predicting a baseball game"
-        width="90%">
-    <p>Model correctly classifying a picture I took at a baseball game</p>
-</div>
+<table>
+    <tr>
+        <td width="50%" align="center">
+            <img src="./images/sports_ml/sports_ml_demo-image.png" alt="Model correctly predicting a baseball game" width="100%">
+            <br>
+            <p>Model correctly classifying a picture I took at a baseball game</p>
+        </td>
+    </tr>
+</table>
 
 <br>
 
@@ -95,14 +98,14 @@ Python command line project that allows the user to view information about march
 
 #### Demo Images
 
-<table style="border: 0; border-collapse: collapse;">
+<table>
   <tr>
-    <td width="50%" align="center" style="border: 0;">
+    <td width="50%" align="center">
         <img src="./images/mm_db/mm_db_team.png" alt="individual team results showing for Virginia Tech" width="100%">
         <br>
         <p>Single team tournament history</p>
     </td>
-    <td width="50%" align="center" style="border: 0;">
+    <td width="50%" align="center">
         <img src="./images/mm_db/mm_db_graph.png" alt="graph comparing team performances" width="100%">
         <br>
         <p>Output graph comparing team histories</p>
